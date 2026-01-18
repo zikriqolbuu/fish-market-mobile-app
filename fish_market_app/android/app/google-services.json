@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "142713973550",
+    "project_id": "uas-pemob-4107f",
+    "storage_bucket": "uas-pemob-4107f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:142713973550:android:ea9f3f4be2672c824fa8bf",
+        "android_client_info": {
+          "package_name": "com.example.fish_market_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2Hxbr4ge_eyEQfd_8VKY0ov1QtQOr69s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
